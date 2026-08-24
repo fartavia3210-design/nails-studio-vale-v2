@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light;
+
+  /* Brand palette — Nails Studio Vale (rosa refinado, WCAG AA) */
+  --bg: #fff5f8;
+  --card: rgba(255, 255, 255, 0.86);
+  --card-strong: #ffffff;
+  --surface-soft: #ffe4ec;
+  --border: rgba(122, 36, 62, 0.14);
+  --border-strong: rgba(122, 36, 62, 0.26);
+
+  --text: #33161f;
+  --text-muted: #7d4a5c;
+  --text-faint: #a87687;
+  --text-on-brand: #ffffff;
+
+  --primary: #d94372;
+  --primary-dark: #a8204c;
+  --primary-soft: rgba(217, 67, 114, 0.1);
+  --primary-ring: rgba(217, 67,114, 0.12);
+
+  --success-bg: #e2f7e7;
+  --success-text: #176b35;
+  --danger-bg: #ffe5e5;
+  --danger-text: #a52222;
+  --danger-border: rgba(165, 34, 34, 0.16);
+  --warning-bg: #fff4dd;
+  --warning-text: #8a5a00;
+  --info-bg: #e5f1ff;
+  --info-text: #1d4f8a;
+
+  /* Status colors for appointments */
+  --status-scheduled: #1d4f8a;
+  --status-scheduled-bg: #e5f1ff;
+  --status-confirmed: #176b35;
+  --status-confirmed-bg: #e2f7e7;
+  --status-completed: #6d28d9;
+  --status-completed-bg: #ede9fe;
+  --status-canceled: #a52222;
+  --status-canceled-bg: #ffe5e5;
+  --status-no-show: #8a5a00;
+  --status-no-show-bg: #fff4dd;
+
+  /* Typography */
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Radii */
+  --radius-xs: 10px;
+  --radius-sm: 14px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 30px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 14px 38px rgba(107, 32, 58, 0.12);
+  --shadow-float: 0 18px 50px rgba(107, 32, 58, 0.18);
+  --shadow-brand: 0 14px 30px rgba(217, 67, 114, 0.25);
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.35rem;
+  --space-6: 1.75rem;
+
+  /* Layout */
+  --app-max-width: 480px;
+  --bottom-nav-height: 64px;
+}
