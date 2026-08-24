@@ -10,3 +10,11 @@ playwright-report/
 test-results/
 
 supabase/.temp/
+.vercel
+.env*
+
+
+supabase/.temp/
+.vercel
+.env*
+!.env.example
